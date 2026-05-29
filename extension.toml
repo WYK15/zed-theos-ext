@@ -8,4 +8,4 @@ repository = "https://github.com/WYK15/zed-theos-ext"
 
 [grammars.logos]
 repository = "https://github.com/WYK15/zed-theos-ext"
-rev = "main"
+rev = "6f31126786734452b8d118a3d9a92255eaa1d303"
