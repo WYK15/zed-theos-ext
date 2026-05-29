@@ -1,0 +1,11 @@
+id = "logos"
+name = "Logos"
+version = "0.0.1"
+schema_version = 1
+authors = ["WYK15"]
+description = "Logos/Theos language support for Zed"
+repository = "https://github.com/WYK15/zed-theos-ext"
+
+[grammars.logos]
+repository = "https://github.com/WYK15/zed-theos-ext"
+rev = "main"

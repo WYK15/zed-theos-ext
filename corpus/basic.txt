@@ -1,0 +1,50 @@
+==================
+Basic Logos tweak
+==================
+
+#import <UIKit/UIKit.h>
+
+%config(generator=MobileSubstrate)
+
+%group SpringBoardHooks
+%hook SBApplicationController
+
+%property (nonatomic, strong) NSString *displayName;
+
+%new
+- (void)handleTapGesture:(UITapGestureRecognizer *)gestureRecognizer {
+    NSLog(@"Received tap: %@", gestureRecognizer);
+    %orig;
+}
+
+- (id)applicationWithBundleIdentifier:(NSString *)bundleIdentifier {
+    return %orig(bundleIdentifier);
+}
+
+%end
+%end
+
+%ctor {
+    Class cls = %c(SBApplicationController);
+    %init(SpringBoardHooks, SBApplicationController=cls);
+}
+
+---
+
+(source_file
+  (preproc_directive)
+  (config_directive)
+  (group_directive
+    name: (identifier))
+  (hook_directive
+    name: (identifier))
+  (property_directive)
+  (new_directive)
+  (method_definition
+    selector: (selector))
+  (method_definition
+    selector: (selector))
+  (end_directive)
+  (end_directive)
+  (ctor_directive))
+

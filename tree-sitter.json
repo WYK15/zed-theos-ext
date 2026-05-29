@@ -1,0 +1,35 @@
+{
+  "grammars": [
+    {
+      "name": "logos",
+      "camelcase": "Logos",
+      "scope": "source.logos",
+      "path": ".",
+      "file-types": [
+        "x",
+        "xm",
+        "xi"
+      ],
+      "highlights": "queries/highlights.scm"
+    }
+  ],
+  "metadata": {
+    "version": "0.0.1",
+    "license": "MIT",
+    "description": "Tree-sitter grammar for Logos/Theos source files",
+    "authors": [
+      {
+        "name": "Local"
+      }
+    ]
+  },
+  "bindings": {
+    "c": true,
+    "node": false,
+    "rust": false,
+    "go": false,
+    "swift": false,
+    "python": false
+  }
+}
+
